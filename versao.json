@@ -1,14 +1,16 @@
 {
-  "versao": "1.0",
-  "codigo": "20261219005420",
+  "versao": "1.1",
+  "codigo": "20261219022959",
   "data": "18/12/2026",
   "notas": [
-    "Atualização pelo próprio programa: aparece uma faixa e é só clicar em Atualizar",
-    "Centros de custo pela KS13 do SAP na pasta Maestro\\Base",
-    "Base da equipe dentro da pasta Maestro no OneDrive"
+    "Segunda leitura do Soma às 19:30, sem mexer na Clara",
+    "Só um aprovador executa cada pedido, mesmo com dois PCs",
+    "Pedido mostra as etapas não concluídas por motivo e o histórico de envios por UUID do cartão",
+    "Busca do topo com sugestões de loja, cartão, chamado e pedido",
+    "Indicadores e Riscos abrem mais rápido"
   ],
-  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261219005420/InstalarMaestro.exe",
-  "sha256": "a3808fcffc1bcac3f5657dc7f49a8d9ead8890136bc4f0e038e6f49cd5adee6a",
-  "tamanho": 51569664,
-  "publicado_em": "2026-12-18T21:54:40"
+  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261219022959/InstalarMaestro.exe",
+  "sha256": "a3f48e45f51eae4715f44cbe72097b111d9beaaaff7f3ebc23fc93d1c7ac0dd2",
+  "tamanho": 51580416,
+  "publicado_em": "2026-12-18T23:30:16"
 }
