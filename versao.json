@@ -1,16 +1,16 @@
 {
-  "versao": "1.5",
-  "codigo": "20261219050947",
+  "versao": "1.6",
+  "codigo": "20261219054244",
   "data": "19/12/2026",
   "notas": [
-    "Fechar a janela leva o Maestro direto para a bandeja, sem pergunta",
-    "Ctrl - / Ctrl + / Ctrl 0 ajustam o zoom da janela inteira",
-    "Ficha da loja: tabela de cartões com todos os dados da tela Cartões, CPF e UUIDs",
-    "Visão geral: limite usado x saldo, lojas perto do limite e fatura ciclo a ciclo contra um ano antes",
-    "Prestação de contas: dias médios em aberto, em aprovação por tipo de despesa e lista de chamados"
+    "No computador do titular, o app abre sempre em modo real (não cai mais em Simulação)",
+    "Acessos: revogar acesso, desconectar e ver quem está conectado agora",
+    "Permissões por perfil: nova opção Atualizar tudo",
+    "Quem aprova: coluna Pode aprovar sempre visível",
+    "Barra do topo alinhada com o menu"
   ],
-  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261219050947/InstalarMaestro.exe",
-  "sha256": "8b20790e5bb3f311d321085031b0ff0aa5d54b679510aedede21726553337871",
-  "tamanho": 51685888,
-  "publicado_em": "2026-12-19T02:10:03"
+  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261219054244/InstalarMaestro.exe",
+  "sha256": "3fe922139ec31556195d8c1034b5afe26cf06bbb6ea42f6964dabe08af8d7976",
+  "tamanho": 51688448,
+  "publicado_em": "2026-12-19T02:43:00"
 }
