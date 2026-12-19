@@ -1,0 +1,14 @@
+{
+  "versao": "1.0",
+  "codigo": "20261219005420",
+  "data": "18/12/2026",
+  "notas": [
+    "Atualização pelo próprio programa: aparece uma faixa e é só clicar em Atualizar",
+    "Centros de custo pela KS13 do SAP na pasta Maestro\\Base",
+    "Base da equipe dentro da pasta Maestro no OneDrive"
+  ],
+  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261219005420/InstalarMaestro.exe",
+  "sha256": "a3808fcffc1bcac3f5657dc7f49a8d9ead8890136bc4f0e038e6f49cd5adee6a",
+  "tamanho": 51569664,
+  "publicado_em": "2026-12-18T21:54:40"
+}
