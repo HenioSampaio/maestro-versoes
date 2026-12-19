@@ -1,14 +1,17 @@
 {
-  "versao": "1.3",
-  "codigo": "20261219034125",
+  "versao": "1.4",
+  "codigo": "20261219042424",
   "data": "19/12/2026",
   "notas": [
-    "Soma não cai mais: a sessão fica guardada e volta sozinha ao reabrir",
-    "A cada 10 minutos o Maestro mantém a sessão do Soma viva; se vencer, entra de novo sem abrir janela",
-    "Rotinas da manhã e da noite só mostram a janela do Soma se precisar de você"
+    "Ao fechar a janela, o Maestro pergunta: deixar na bandeja ou encerrar de vez",
+    "Ícone perto do relógio: clique para abrir, botão direito para encerrar",
+    "Abrir o Maestro de novo traz a janela que já está aberta",
+    "Clique na versão ao lado da logo para ver as novidades de cada versão",
+    "A faixa de versão nova some quando você já está na mais nova",
+    "Acerto do cadastro com tela nova e ficha da loja com os UUIDs"
   ],
-  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261219034125/InstalarMaestro.exe",
-  "sha256": "d02ac91cde4664636f36b73347c6cce23a38ce4d410b5c272a7861cda3df2dca",
-  "tamanho": 51597312,
-  "publicado_em": "2026-12-19T00:41:39"
+  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261219042424/InstalarMaestro.exe",
+  "sha256": "61461ed9143963170f2b2f942efabae15e4cd2dea10bace13bc8097c9ce5ace4",
+  "tamanho": 51681792,
+  "publicado_em": "2026-12-19T01:24:40"
 }
