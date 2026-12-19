@@ -1,16 +1,18 @@
 {
-  "versao": "1.1",
-  "codigo": "20261219022959",
-  "data": "18/12/2026",
+  "versao": "1.2",
+  "codigo": "20261219032504",
+  "data": "19/12/2026",
   "notas": [
-    "Segunda leitura do Soma às 19:30, sem mexer na Clara",
-    "Só um aprovador executa cada pedido, mesmo com dois PCs",
-    "Pedido mostra as etapas não concluídas por motivo e o histórico de envios por UUID do cartão",
-    "Busca do topo com sugestões de loja, cartão, chamado e pedido",
-    "Indicadores e Riscos abrem mais rápido"
+    "Abertura nova: logo animada, nome e versão antes de o programa abrir",
+    "Versão aparece ao lado da logo no menu",
+    "Zoom na janela com Ctrl - e Ctrl +",
+    "Instalador novo, com as etapas da instalação",
+    "Atualizar tudo mostra a etapa que está lendo e não trava",
+    "Leitura do RH bem mais rápida",
+    "Seletor de pasta das chaves da Clara abre na frente"
   ],
-  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261219022959/InstalarMaestro.exe",
-  "sha256": "a3f48e45f51eae4715f44cbe72097b111d9beaaaff7f3ebc23fc93d1c7ac0dd2",
-  "tamanho": 51580416,
-  "publicado_em": "2026-12-18T23:30:16"
+  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261219032504/InstalarMaestro.exe",
+  "sha256": "d0e6e3580fc6dd20f40e9c45cefbb8f091916cc4f8126b7cfd13bf38e67bea46",
+  "tamanho": 51595264,
+  "publicado_em": "2026-12-19T00:25:19"
 }
