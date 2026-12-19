@@ -1,14 +1,16 @@
 {
-  "versao": "1.7",
-  "codigo": "20261219145820",
+  "versao": "1.8",
+  "codigo": "20261219202331",
   "data": "19/12/2026",
   "notas": [
-    "Atualizar tudo e executar pedidos mostram o progresso no próprio botão, inclusive com a janela reduzida.",
-    "Para revogar acesso, desconectar ou cancelar um pedido, segure o botão por 1,5 s. Solte antes para desistir.",
-    "No Painel, o selo Parcialmente concluído agora cabe na linha do tempo sem cobrir o título."
+    "Guia da assistente com destaques na tela e exercício de primeira consulta.",
+    "Amplie tabelas e gráficos mantendo os filtros. Pressione Esc para voltar.",
+    "A partir da 1.8, o Maestro aguarda a instalação antes de fechar e reabrir a janela. Ao atualizar da 1.7, ainda pode ser preciso reabrir uma vez.",
+    "Para troca de gerente e segunda via vinculadas a um chamado, a aprovação individual permite revisar a resposta e autorizar o atendimento no Soma. A opção de executar apenas na Clara permanece.",
+    "O Maestro confere a baixa e sinaliza pendências sem repetir o envio."
   ],
-  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261219145820/InstalarMaestro.exe",
-  "sha256": "bf7b816e58bf4b61cdf7d73c987039bfabd648ddcfee2fde14f41b135f11ea97",
-  "tamanho": 51692032,
-  "publicado_em": "2026-12-19T11:58:42"
+  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261219202331/InstalarMaestro.exe",
+  "sha256": "b572fd527b5a5c818795237513190f2aad3222e80d61e9ef12d670fd66d82f9e",
+  "tamanho": 51705344,
+  "publicado_em": "2026-12-19T17:24:22"
 }
