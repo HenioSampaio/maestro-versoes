@@ -1,16 +1,15 @@
 {
-  "versao": "1.8",
-  "codigo": "20261219202331",
-  "data": "19/12/2026",
+  "versao": "1.9",
+  "codigo": "20261221150712",
+  "data": "21/12/2026",
   "notas": [
-    "Guia da assistente com destaques na tela e exercício de primeira consulta.",
-    "Amplie tabelas e gráficos mantendo os filtros. Pressione Esc para voltar.",
-    "A partir da 1.8, o Maestro aguarda a instalação antes de fechar e reabrir a janela. Ao atualizar da 1.7, ainda pode ser preciso reabrir uma vez.",
-    "Para troca de gerente e segunda via vinculadas a um chamado, a aprovação individual permite revisar a resposta e autorizar o atendimento no Soma. A opção de executar apenas na Clara permanece.",
-    "O Maestro confere a baixa e sinaliza pendências sem repetir o envio."
+    "Treinamento no menu com dez etapas, exercícios fictícios e opção de continuar de onde parou.",
+    "Em Acessos, o administrador acompanha as etapas concluídas pela equipe.",
+    "Em Lotes preparados, o aprovador pode revisar e autorizar a resposta individual sobre recuperação de senha e troca de aprovador pela TI.",
+    "O Maestro confere a baixa no Soma e bloqueia o reenvio automático quando o resultado é incerto."
   ],
-  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261219202331/InstalarMaestro.exe",
-  "sha256": "b572fd527b5a5c818795237513190f2aad3222e80d61e9ef12d670fd66d82f9e",
-  "tamanho": 51705344,
-  "publicado_em": "2026-12-19T17:24:22"
+  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261221150712/InstalarMaestro.exe",
+  "sha256": "1886e2f468e4e8613114ac58a9c1135ffafe77ce0ee4a3714875e0e650ebb056",
+  "tamanho": 51712000,
+  "publicado_em": "2026-12-21T12:07:43"
 }
