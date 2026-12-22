@@ -1,17 +1,17 @@
 {
-  "versao": "2.0",
-  "codigo": "20261222002238",
-  "data": "21/12/2026",
+  "versao": "2.1",
+  "codigo": "20261222152738",
+  "data": "22/12/2026",
   "notas": [
-    "Visual novo, mais leve e organizado: lateral fina, detalhe do chamado ao lado da fila e busca rápida com Ctrl+K.",
-    "Autonomia comprovada: a tela Autonomia mostra só o que foi realmente resolvido, com baixa confirmada no Soma.",
-    "Se a leitura do Soma falhar, o Maestro relê sozinho algumas vezes antes de pedir ajuda — e nunca reenvia resposta sem certeza.",
-    "Mais tipos de chamado entram no atendimento automático, sempre com conferência quando houver dúvida.",
-    "Quando um chamado pede conferência, a tela mostra o próximo passo em vez de uma resposta genérica.",
-    "Perdão de dívida saiu da fila da assistente: vai direto para a coordenação e a diretoria aprovarem no Soma."
+    "Fila de decisoes nova: o time aprova ou recusa, sem alcada, e o programa executa. Lista por prazo, detalhe ao lado e avanco automatico para o proximo item.",
+    "Linguagem profissional em todo o programa e contagem unica: menu, sininho e fila mostram o mesmo numero de decisoes pendentes.",
+    "Lateral nao expande mais ao passar o mouse, tela de abertura nova e Verificar atualizacao sempre visivel em Ajustes.",
+    "Revisao completa das 23 telas: layout, textos, graficos e botoes conferidos, tema escuro e celular corrigidos.",
+    "Modelos pendentes so aparecem para o administrador, desfazer seguro no historico de decisoes e dado faltante vira cartao na fila com so o campo que falta.",
+    "Visao geral sem repeticao de Sem leitura, Acessos com confirmacao e desfazer, atividades automaticas de hoje no Painel e atalhos de teclado na fila."
   ],
-  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261222002238/InstalarMaestro.exe",
-  "sha256": "69c57e29f39129253201023df0ce3ba842a35323c916b52347991accd5a6ac51",
-  "tamanho": 51746816,
-  "publicado_em": "2026-12-21T21:23:03"
+  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261222152738/InstalarMaestro.exe",
+  "sha256": "80e006c37c29be7158f23f925d0d806e44469bffafbc22c73ec1d8dfdea651df",
+  "tamanho": 51797504,
+  "publicado_em": "2026-12-22T12:28:03"
 }
