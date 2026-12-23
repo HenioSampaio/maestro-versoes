@@ -1,17 +1,17 @@
 {
-  "versao": "2.1",
-  "codigo": "20261222152738",
+  "versao": "2.2",
+  "codigo": "20261223022044",
   "data": "22/12/2026",
   "notas": [
-    "Fila de decisoes nova: o time aprova ou recusa, sem alcada, e o programa executa. Lista por prazo, detalhe ao lado e avanco automatico para o proximo item.",
-    "Linguagem profissional em todo o programa e contagem unica: menu, sininho e fila mostram o mesmo numero de decisoes pendentes.",
-    "Lateral nao expande mais ao passar o mouse, tela de abertura nova e Verificar atualizacao sempre visivel em Ajustes.",
-    "Revisao completa das 23 telas: layout, textos, graficos e botoes conferidos, tema escuro e celular corrigidos.",
-    "Modelos pendentes so aparecem para o administrador, desfazer seguro no historico de decisoes e dado faltante vira cartao na fila com so o campo que falta.",
-    "Visao geral sem repeticao de Sem leitura, Acessos com confirmacao e desfazer, atividades automaticas de hoje no Painel e atalhos de teclado na fila."
+    "Duas pessoas podem decidir, cada uma no seu computador. Um computador executa por vez, e nenhuma operação se repete.",
+    "Ao aprovar troca de gerente ou cartão novo, a loja recebe a resposta no Soma. O texto aparece antes da aprovação.",
+    "Fila de decisões mais rápida, com prazo, impacto e prova no mesmo lugar.",
+    "Telas e textos revisados: uma palavra para cada coisa, erros que dizem o que fazer e confirmação com o item em destaque.",
+    "Instalação e abertura novas: o Maestro encontra a pasta da equipe e explica o que fazer quando ela não está sincronizada.",
+    "Guia de primeiro acesso refeito. Para rever, use o botão de ajuda (?)."
   ],
-  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261222152738/InstalarMaestro.exe",
-  "sha256": "80e006c37c29be7158f23f925d0d806e44469bffafbc22c73ec1d8dfdea651df",
-  "tamanho": 51797504,
-  "publicado_em": "2026-12-22T12:28:03"
+  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261223022044/InstalarMaestro.exe",
+  "sha256": "a73b64991a5e751128118e2ad0dde620f1d09453600b956fa16cc802e0976397",
+  "tamanho": 51841536,
+  "publicado_em": "2026-12-22T23:25:17"
 }
