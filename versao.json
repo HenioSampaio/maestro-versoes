@@ -1,17 +1,17 @@
 {
-  "versao": "2.2",
-  "codigo": "20261223022044",
-  "data": "22/12/2026",
+  "versao": "2.3",
+  "codigo": "20261223215630",
+  "data": "23/12/2026",
   "notas": [
-    "Duas pessoas podem decidir, cada uma no seu computador. Um computador executa por vez, e nenhuma operação se repete.",
-    "Ao aprovar troca de gerente ou cartão novo, a loja recebe a resposta no Soma. O texto aparece antes da aprovação.",
-    "Fila de decisões mais rápida, com prazo, impacto e prova no mesmo lugar.",
-    "Telas e textos revisados: uma palavra para cada coisa, erros que dizem o que fazer e confirmação com o item em destaque.",
-    "Instalação e abertura novas: o Maestro encontra a pasta da equipe e explica o que fazer quando ela não está sincronizada.",
-    "Guia de primeiro acesso refeito. Para rever, use o botão de ajuda (?)."
+    "Primeiro dia: boas-vindas e três lições curtas nas próprias telas, com exemplos fictícios. Para rever, use o botão de ajuda (?).",
+    "Chamados: tela nova com a fila por prazo, o pedido da loja, um próximo passo por vez e a resposta pronta.",
+    "Respostas para enviar e Histórico de envios refeitos: um texto e um botão por loja, e a confirmação de cada envio.",
+    "Conexão com o Soma corrigida: o botão continua à vista quando a entrada não termina, e o alto da tela avisa quando falta conectar.",
+    "Pedido que não foi executado mostra o motivo e até onde foi. Decisões registradas mostram o resultado.",
+    "Ajuda em cada tela e significado das palavras."
   ],
-  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261223022044/InstalarMaestro.exe",
-  "sha256": "a73b64991a5e751128118e2ad0dde620f1d09453600b956fa16cc802e0976397",
-  "tamanho": 51841536,
-  "publicado_em": "2026-12-22T23:25:17"
+  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261223215630/InstalarMaestro.exe",
+  "sha256": "75b51eef25404f05e42be76149177b8548058c4d747bb8755dc247c13e76c300",
+  "tamanho": 51885056,
+  "publicado_em": "2026-12-23T19:00:58"
 }
