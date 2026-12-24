@@ -1,14 +1,14 @@
 {
-  "versao": "2.4",
-  "codigo": "20261224143515",
+  "versao": "2.5",
+  "codigo": "20261224170417",
   "data": "24/12/2026",
   "notas": [
-    "Extrato do cartão, em Lojas: compras, estornos, recusas e gasto acumulado de cada ciclo, com filtro por datas e Excel.",
-    "O Maestro passa a guardar as mudanças de limite de cada cartão. O extrato mostra o limite de cada data e avisa quando o gasto passar dele.",
-    "Em Cartões, o final do cartão abre o extrato."
+    "Aviso de versão nova na tela, com as novidades, o botão Atualizar agora e o andamento do download.",
+    "O Maestro procura versão nova ao abrir, a cada 10 minutos e quando você volta para a janela.",
+    "Se você deixar para depois, a marca Atualizar fica no menu e o aviso, no sino."
   ],
-  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261224143515/InstalarMaestro.exe",
-  "sha256": "a168cab143e39006032f7e6d187f2e170d454c6bcf1079edcef54d9e7690d6fb",
-  "tamanho": 51895808,
-  "publicado_em": "2026-12-24T11:40:28"
+  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261224170417/InstalarMaestro.exe",
+  "sha256": "6e7e1bf8a7784d80a65ab3b0b7fb7e7d965c063424d0a1c3835ccaf00398ce96",
+  "tamanho": 51897344,
+  "publicado_em": "2026-12-24T14:09:53"
 }
