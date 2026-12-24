@@ -1,17 +1,14 @@
 {
-  "versao": "2.3",
-  "codigo": "20261223215630",
-  "data": "23/12/2026",
+  "versao": "2.4",
+  "codigo": "20261224143515",
+  "data": "24/12/2026",
   "notas": [
-    "Primeiro dia: boas-vindas e três lições curtas nas próprias telas, com exemplos fictícios. Para rever, use o botão de ajuda (?).",
-    "Chamados: tela nova com a fila por prazo, o pedido da loja, um próximo passo por vez e a resposta pronta.",
-    "Respostas para enviar e Histórico de envios refeitos: um texto e um botão por loja, e a confirmação de cada envio.",
-    "Conexão com o Soma corrigida: o botão continua à vista quando a entrada não termina, e o alto da tela avisa quando falta conectar.",
-    "Pedido que não foi executado mostra o motivo e até onde foi. Decisões registradas mostram o resultado.",
-    "Ajuda em cada tela e significado das palavras."
+    "Extrato do cartão, em Lojas: compras, estornos, recusas e gasto acumulado de cada ciclo, com filtro por datas e Excel.",
+    "O Maestro passa a guardar as mudanças de limite de cada cartão. O extrato mostra o limite de cada data e avisa quando o gasto passar dele.",
+    "Em Cartões, o final do cartão abre o extrato."
   ],
-  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261223215630/InstalarMaestro.exe",
-  "sha256": "75b51eef25404f05e42be76149177b8548058c4d747bb8755dc247c13e76c300",
-  "tamanho": 51885056,
-  "publicado_em": "2026-12-23T19:00:58"
+  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261224143515/InstalarMaestro.exe",
+  "sha256": "a168cab143e39006032f7e6d187f2e170d454c6bcf1079edcef54d9e7690d6fb",
+  "tamanho": 51895808,
+  "publicado_em": "2026-12-24T11:40:28"
 }
