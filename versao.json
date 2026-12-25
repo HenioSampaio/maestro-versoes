@@ -1,14 +1,15 @@
 {
-  "versao": "2.5",
-  "codigo": "20261224170417",
-  "data": "24/12/2026",
+  "versao": "2.6",
+  "codigo": "20261225220607",
+  "data": "25/12/2026",
   "notas": [
-    "Aviso de versão nova na tela, com as novidades, o botão Atualizar agora e o andamento do download.",
-    "O Maestro procura versão nova ao abrir, a cada 10 minutos e quando você volta para a janela.",
-    "Se você deixar para depois, a marca Atualizar fica no menu e o aviso, no sino."
+    "O Maestro monta sozinho a proposta dos chamados que reconhece: o que fazer e a resposta para a loja. Você aprova ou recusa.",
+    "Os anexos do chamado abrem dentro do próprio Maestro.",
+    "Dois fatores: a loja recebe o passo a passo para redefinir sozinha. O portal da Clara só é usado se não resolver.",
+    "Cartão a caminho: a resposta ensina a loja a acompanhar a entrega."
   ],
-  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261224170417/InstalarMaestro.exe",
-  "sha256": "6e7e1bf8a7784d80a65ab3b0b7fb7e7d965c063424d0a1c3835ccaf00398ce96",
-  "tamanho": 51897344,
-  "publicado_em": "2026-12-24T14:09:53"
+  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261225220607/InstalarMaestro.exe",
+  "sha256": "6705f1237f0206bb0e80f954fdeab012082c07f3fc339b317b29f61f328caa1f",
+  "tamanho": 51921408,
+  "publicado_em": "2026-12-25T19:15:19"
 }
