@@ -1,16 +1,15 @@
 {
-  "versao": "2.7.1",
-  "codigo": "20261226161753",
+  "versao": "2.8",
+  "codigo": "20261226184849",
   "data": "26/12/2026",
   "notas": [
-    "Correção: com zoom na janela, os botões Recusar e Aprovar ficam sempre à vista.",
-    "Hoje ficou mais simples: a lista à esquerda, o item à direita e, em cada um, o que a loja pediu, o que o Maestro vai fazer e o que falta conferir.",
-    "O Maestro lê o termo e o documento da troca de gerente e avisa quando o CPF é diferente do chamado.",
-    "Decididas mostra o que foi feito, passo a passo, e se a loja recebeu a resposta.",
-    "Atualizar ficou bem mais rápido e não trava a tela. O Soma se conecta de novo sozinho."
+    "A fatura da Clara fecha sozinha: já sai dividida por área, com a macro FB60 de cada uma preenchida. Basta aprovar em Hoje.",
+    "Faturamento mostra o que falta lançar e aprovar, e confere o total com a Clara e com o boleto.",
+    "Chamado que espera um documento da loja só volta para Hoje quando ela responde.",
+    "A janela aberta se atualiza sozinha quando chega uma versão nova."
   ],
-  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261226161753/InstalarMaestro.exe",
-  "sha256": "94ceda995e5ef37b648ead23c7087df18753b6342a967b3640de8dfb1d55d3cd",
-  "tamanho": 51943936,
-  "publicado_em": "2026-12-26T13:30:06"
+  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261226184849/InstalarMaestro.exe",
+  "sha256": "59af3d0e3cca0057dadcd469fa5faf9f19c8fe6c87f52a2f25cd76b9561b16d1",
+  "tamanho": 51971072,
+  "publicado_em": "2026-12-26T15:57:57"
 }
