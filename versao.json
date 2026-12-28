@@ -1,15 +1,15 @@
 {
-  "versao": "2.8",
-  "codigo": "20261226184849",
-  "data": "26/12/2026",
+  "versao": "2.8.1",
+  "codigo": "20261228191027",
+  "data": "28/12/2026",
   "notas": [
+    "Correção: a conferência de quem saiu da empresa e o cadastro de lojas ficam prontos já na primeira leitura do dia.",
     "A fatura da Clara fecha sozinha: já sai dividida por área, com a macro FB60 de cada uma preenchida. Basta aprovar em Hoje.",
     "Faturamento mostra o que falta lançar e aprovar, e confere o total com a Clara e com o boleto.",
-    "Chamado que espera um documento da loja só volta para Hoje quando ela responde.",
-    "A janela aberta se atualiza sozinha quando chega uma versão nova."
+    "Chamado que espera um documento da loja só volta para Hoje quando ela responde."
   ],
-  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261226184849/InstalarMaestro.exe",
-  "sha256": "59af3d0e3cca0057dadcd469fa5faf9f19c8fe6c87f52a2f25cd76b9561b16d1",
-  "tamanho": 51971072,
-  "publicado_em": "2026-12-26T15:57:57"
+  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20261228191027/InstalarMaestro.exe",
+  "sha256": "5bb19edeab946c165bd97cd8e22278f2ae3d2f42ce1ff5abb622fc601631ed91",
+  "tamanho": 51971584,
+  "publicado_em": "2026-12-28T19:41:49"
 }
