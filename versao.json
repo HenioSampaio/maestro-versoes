@@ -1,14 +1,14 @@
 {
-  "versao": "2.9.1",
-  "codigo": "20270101032758",
+  "versao": "2.9.2",
+  "codigo": "20270101122721",
   "data": "01/01/2027",
   "notas": [
-    "Na tela Hoje, busque por loja, chamado ou assunto. Os filtros de prazo acompanham a busca.",
-    "Nas pendências de crédito, confira os pedidos anteriores da loja. A tela separa o encerramento do chamado da confirmação do crédito.",
-    "A fila destaca o item selecionado e permite usar / para buscar, Esc para limpar e Home e End para ir ao início e ao fim."
+    "O histórico de crédito extra permite localizar e copiar o UUID do cartão. Um chamado encerrado, por si só, não comprova a liberação.",
+    "O Maestro retém o pedido de crédito para conferência se o cartão divergir do informado no Soma.",
+    "Aprovações simultâneas na mesma pasta têm uma única confirmação. O Maestro confere o registro de execução se um pedido antigo reaparecer e evita reenvios quando o resultado é incerto."
   ],
-  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20270101032758/InstalarMaestro.exe",
-  "sha256": "f26c49191f8ccf260b3a5b0a247f52e3d5f3f905ef1ea047ca4bed52d70096a5",
-  "tamanho": 51983360,
-  "publicado_em": "2027-01-01T00:30:05"
+  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20270101122721/InstalarMaestro.exe",
+  "sha256": "8878f919c62a19ec0f65739c6404bc74db1879f2ed78c796d6debed845e71446",
+  "tamanho": 51984896,
+  "publicado_em": "2027-01-01T09:30:32"
 }
