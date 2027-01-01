@@ -1,16 +1,14 @@
 {
-  "versao": "2.9",
-  "codigo": "20270101021947",
-  "data": "31/12/2026",
+  "versao": "2.9.1",
+  "codigo": "20270101032758",
+  "data": "01/01/2027",
   "notas": [
-    "Hoje reúne chamados do mesmo cartão e alerta sobre possíveis pedidos de crédito repetidos. Cada chamado mantém sua própria decisão.",
-    "Crédito extra confere o valor do formulário e das mensagens da loja. Se o acumulado do mês mudar, a proposta precisa de nova conferência.",
-    "O Maestro identifica pedidos de cancelamento e assuntos pendentes antes de sugerir o encerramento.",
-    "O administrador pode conferir e corrigir vínculos de cartões no Soma antes de a loja abrir um chamado.",
-    "Depois de várias aprovações, o Maestro agrupa as consultas à Clara para reduzir falhas de conexão."
+    "Na tela Hoje, busque por loja, chamado ou assunto. Os filtros de prazo acompanham a busca.",
+    "Nas pendências de crédito, confira os pedidos anteriores da loja. A tela separa o encerramento do chamado da confirmação do crédito.",
+    "A fila destaca o item selecionado e permite usar / para buscar, Esc para limpar e Home e End para ir ao início e ao fim."
   ],
-  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20270101021947/InstalarMaestro.exe",
-  "sha256": "d6b19e3389306574648928f0c1b4c2e56645dd0f5d3f572983bcb93bd4252003",
-  "tamanho": 51977728,
-  "publicado_em": "2026-12-31T23:22:45"
+  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20270101032758/InstalarMaestro.exe",
+  "sha256": "f26c49191f8ccf260b3a5b0a247f52e3d5f3f905ef1ea047ca4bed52d70096a5",
+  "tamanho": 51983360,
+  "publicado_em": "2027-01-01T00:30:05"
 }
