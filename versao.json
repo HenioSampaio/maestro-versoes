@@ -1,14 +1,14 @@
 {
-  "versao": "2.9.2",
-  "codigo": "20270101122721",
-  "data": "01/01/2027",
+  "versao": "2.9.3",
+  "codigo": "20270102144916",
+  "data": "02/01/2027",
   "notas": [
-    "O histórico de crédito extra permite localizar e copiar o UUID do cartão. Um chamado encerrado, por si só, não comprova a liberação.",
-    "O Maestro retém o pedido de crédito para conferência se o cartão divergir do informado no Soma.",
-    "Aprovações simultâneas na mesma pasta têm uma única confirmação. O Maestro confere o registro de execução se um pedido antigo reaparecer e evita reenvios quando o resultado é incerto."
+    "Os chamados mostram as mensagens públicas da loja e da equipe em ordem cronológica, com autor e horário quando disponíveis. Atualize a leitura do Soma para carregar as conversas anteriores.",
+    "O Maestro sinaliza ações já iniciadas pela equipe para conferência antes de repetir um pedido.",
+    "As 25 telas têm navegação mais simples, filtros mais claros e melhor adaptação a telas estreitas."
   ],
-  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20270101122721/InstalarMaestro.exe",
-  "sha256": "8878f919c62a19ec0f65739c6404bc74db1879f2ed78c796d6debed845e71446",
-  "tamanho": 51984896,
-  "publicado_em": "2027-01-01T09:30:32"
+  "exe": "https://github.com/HenioSampaio/maestro-versoes/releases/download/v20270102144916/InstalarMaestro.exe",
+  "sha256": "b10210b13f668ff45d474d3a5cf136c747d54681a56c6bd875ee39f2b7192003",
+  "tamanho": 51993088,
+  "publicado_em": "2027-01-02T11:53:44"
 }
